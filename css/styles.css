@@ -1,7 +1,72 @@
 
+/*Font-family från google*/
+
 .montserrat-font {
-  font-family: "Montserrat", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    padding: 10px; 10px; 10px; 10px;
+
+}
+
+/*Font storlek att utgå ifrån*/
+html {
+    font-size: 62.5%; /* 1rem = 10px */
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+}
+
+nav ul a {
+    color: black;
+}
+
+nav ul {
+    display: flex;
+    justify-content: right;
+    list-style-type: none;
+    gap: 20px;
+    font-weight: bold;
+    font-size: 1.6rem;
+    padding-right: 20px;
+}
+
+nav li a:hover {
+    color: #595dd9;
+}
+
+body {
+    font-size: 1.6rem;
+    line-height: 1.5;
+}
+
+
+main {
+    max-width: 58ch;
+}
+
+/*centrerad i mobil
+
+
+
+/*Stor skärmstorlek*/
+@media (max-width: 600px) {
+    .image1 {
+        display: flex;
+        justify-content: right;
+    }
+
+    .webb-text {
+        display: block;
+        box-direction: column;
+       
+    }
 }
