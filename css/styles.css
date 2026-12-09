@@ -18,6 +18,9 @@ html {
 header {
     display: flex;
     justify-content: space-between;
+    max-width: 1110px;
+    margin: auto;
+    padding: 1 rem;
 }
 
 nav{
@@ -43,6 +46,24 @@ nav li a:hover {
     color: #595dd9;
 }
 
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 780px) {
+    .menu-toggle {
+        display: block;
+        font-size: 2rem;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: none;
+    }
+}
+
 body {
     font-size: 1.6rem;
     line-height: 1.5;
@@ -54,24 +75,7 @@ main {
     padding: 1rem;
 }
 
-.bildtext
- {
- margin-top: 0;
-}
-
-
-/*centrerad i mobil*/
-
-
-/*Stor skärmstorlek*/
-@media (max-width: 780px) {
-    .image1 {
-        display: flex;
-        justify-content: center;
-    }
-
-    .textbild {
-        display: block;
-       
-    }
+.image2,
+.image3 {
+    margin: 0;
 }
