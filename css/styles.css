@@ -5,7 +5,7 @@
     font-family: "Montserrat", sans-serif;
     font-optical-sizing: auto;
     font-weight: 500;
-    padding: 10px; 10px; 10px; 10px;
+    padding: 10px; 
 
 }
 
@@ -48,9 +48,10 @@ body {
     line-height: 1.5;
 }
 
-
 main {
     max-width: 58ch;
+    margin: auto;
+    padding: 1rem;
 }
 
 .bildtext
@@ -59,20 +60,18 @@ main {
 }
 
 
-/*centrerad i mobil
-
+/*centrerad i mobil*/
 
 
 /*Stor skärmstorlek*/
-@media (max-width: 600px) {
+@media (max-width: 780px) {
     .image1 {
         display: flex;
-        justify-content: right;
+        justify-content: center;
     }
 
     .textbild {
         display: block;
-        box-direction: column;
        
     }
 }
