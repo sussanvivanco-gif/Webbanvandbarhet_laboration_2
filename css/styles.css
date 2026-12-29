@@ -23,6 +23,11 @@ header {
     padding: 1 rem;
 }
 
+header p {
+    font-size: 3em;
+    font-weight: bold;
+    margin: 0,70em 0;
+}
 nav{
     display: flex;
     justify-content: center;
